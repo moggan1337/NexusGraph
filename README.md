@@ -9,6 +9,24 @@
 
 NexusGraph is a comprehensive, production-ready Graph Neural Network framework designed for researchers and practitioners working with graph-structured data. It provides implementations of state-of-the-art GNN architectures including Graph Convolutional Networks (GCN), GraphSAGE, Graph Attention Networks (GAT), Message Passing Neural Networks (MPNN), Variational Graph Autoencoders (VGAE), and Knowledge Graph Embeddings (TransE, DistMult, RotatE).
 
+## 🎬 Demo
+![NexusGraph Demo](demo.gif)
+
+*Graph neural network training and inference*
+
+## Screenshots
+| Component | Preview |
+|-----------|---------|
+| GNN Architecture | ![arch](screenshots/gnn-arch.png) |
+| Training Curves | ![training](screenshots/training-curves.png) |
+| Embedding View | ![embed](screenshots/embedding-view.png) |
+
+## Visual Description
+GNN architecture displays layer types and connections. Training curves show loss and accuracy over epochs. Embedding view projects node features into 2D with class coloring.
+
+---
+
+
 ## Table of Contents
 
 - [Features](#features)
